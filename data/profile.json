@@ -1,0 +1,75 @@
+{
+  "name": "Maria Romualdo",
+  "photo": "https://avatars.githubusercontent.com/u/90730177?v=4",
+  "job": "Aprendendo TI",
+  "location": "Minas Gerais- MG",
+  "phone": "(31)986041186",
+  "email": "mromualdo77@gmail.com",
+  "skills": {
+    "hardSkills": [
+      {
+        "name": "HTML",
+        "logo": "https://hermes.dio.me/files/assets/6bd4e028-7695-487d-ac25-e973be1c9f9d.svg"
+      },
+      {
+        "name": "CSS",
+        "logo": "https://hermes.dio.me/files/assets/94199d6a-adb7-40fc-af67-1e536519da69.svg"
+      },
+      {
+        "name": "JS",
+        "logo": "https://hermes.dio.me/files/assets/e4f4dfaf-3701-4cb5-b33e-bcd5e9936d44.svg"
+      },
+      {
+        "name": "GIT",
+        "logo": "https://raw.githubusercontent.com/gilbarbara/logos/refs/heads/main/logos/git.svg"
+      },
+      {
+        "name": "POWER BI",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg"
+      }
+    ],
+    "softSkills": [
+      "Empatia",
+      "Trabalho em equipe",
+      "Flexibilidade",
+      "Organização"
+    ]
+  },
+  "languages": [
+    "Português BR",
+    "Italiano (aprendendo)"
+  ],
+  "portfolio": [
+    {
+      "name": "Curso Ministrado na DIO para a criação do site Spiderman",
+      "url": "https://github.com/mromualdo77/Multiveso-Spiderman",
+      "github": true
+    },
+    {
+      "name": "Curso Ministrado na DIO para a criação de uma página de portfolio",
+      "url": "https://github.com/RenanJPaula/js-developer-portfolio",
+      "github": true
+    },
+    {
+      "name": "Curso ministrado na CodeLab para fins educacionais e desafio criação de um blog ",
+      "url": "https://github.com/mromualdo77/Desafios-Codelab/tree/main/Desafio001-Blog"
+    }
+  ],
+  "professionalExperience": [
+    {
+      "name": "",
+      "period": "",
+      "description": "É um prazer trabalhar ao lado de tantos profissionais excepcionais e construir tantas inovações de mercado."
+    },
+    {
+      "name": "",
+      "period": "",
+      "description": "Foi um grande prazer fazer parte deste time fantástico e poder contribuir com a transformação de tantas vidas."
+    },
+    {
+      "name": "",
+      "period": "",
+      "description": "Anos incríveis ao lado de pessoas maravilhosas ajudando muitas empresas por todo o mundo."
+    }
+  ]
+}
